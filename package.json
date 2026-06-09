@@ -1,0 +1,29 @@
+{
+  "name": "ruflo-ai-setup",
+  "version": "1.0.0",
+  "description": "Ruflo AI Agents integration setup with GitHub and Claude Code",
+  "main": "index.js",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "setup:windows": "powershell -ExecutionPolicy Bypass -File setup.ps1",
+    "test": "npx ruflo@latest doctor",
+    "swarm:init": "npx ruflo@latest swarm init --topology hierarchical",
+    "agents:list": "npx ruflo@latest agent list",
+    "memory:search": "npx ruflo@latest memory search --query 'test'",
+    "github:test": "npx ruflo@latest config get github"
+  },
+  "keywords": [
+    "ruflo",
+    "ai-agents",
+    "claude-code",
+    "github-integration",
+    "multi-agent",
+    "orchestration"
+  ],
+  "author": "Ruflo Setup",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=9.0.0"
+  }
+}
